@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Étoile Flambée | Restaurant Gastronomique</title>
+    <!-- Liens vers les polices et icônes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Votre fichier CSS -->
+    <link rel="stylesheet" href="resto.css">
+</head>
+<body>
+
+    <!-- Barre de Navigation -->
+    <header class="navbar">
+        <div class="logo">L'Étoile <span>Flambée</span></div>
+        <nav class="nav-links">
+            <a href="#accueil" class="active">Accueil</a>
+            <a href="#concept">Le Concept</a>
+            <a href="#menu">Notre Carte</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Ouvrir le menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Section Accueil (Hero) -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Une expérience sensorielle unique</span>
+            <h1 class="hero-title">La Haute Gastronomie <br>à Votre Table</h1>
+            <p class="hero-text">Découvrez une cuisine d'auteur raffinée, où chaque plat raconte une histoire de passion, de saison et de terroir.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Découvrir la Carte</a>
+                <a href="#reservation" class="btn btn-secondary">Réserver une Table</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fa-solid fa-arrow-down"></i>
+        </div>
+    </section>
+
+    <!-- Section Concept -->
+    <section id="concept" class="concept-section">
+        <div class="container">
+            <div class="concept-grid">
+                <div class="concept-text">
+                    <span class="section-tag">Notre Philosophie</span>
+                    <h2 class="section-title">L'Art du Goût et de l'Émotion</h2>
+                    <p>Fondé sur le respect absolu du produit, notre chef imagine chaque jour des associations audacieuses pour surprendre vos papilles. Nous travaillons exclusivement avec des producteurs locaux en circuit court.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-leaf"></i>
+                            <div>
+                                <h3>Produits 100% Frais</h3>
+                                <p>Arrivages quotidiens et produits de saison uniquement.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-wine-glass-alt"></i>
+                            <div>
+                                <h3>Cave d'Exception</h3>
+                                <p>Plus de 150 références sélectionnées par notre sommelier.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="concept-visual">
+                    <!-- Image décorative via CSS ou placeholder -->
+                    <div class="image-wrapper">
+                        <div class="main-img"></div>
+                        <div class="floating-badge">
+                            <span class="years">100%</span>
+                            <span class="text">Fait Maison</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Menu / Carte -->
+    <section id="menu" class="menu-section">
+        <div class="container text-center">
+            <span class="section-tag">Créations du Chef</span>
+            <h2 class="section-title">Une Carte Évolutive</h2>
+            
+            <!-- Filtres JavaScript -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="entrees">Entrées</button>
+                <button class="filter-btn" data-filter="plats">Plats</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+
+            <!-- Grille du Menu -->
+            <div class="menu-grid">
+                <!-- Entrée 1 -->
+                <div class="menu-card" data-category="entrees">
+                    <div class="menu-card-img item-e1"></div>
+                    <div class="menu-card-info">
+                        <div class="menu-card-header">
+                            <h3>L'Œuf Parfait</h3>
+                            <span class="price">18 €</span>
+                        </div>
+                        <p class="menu-card-desc">Crème de cèpes des bois, mouillettes truffées et brisures de châtaignes.</p>
+                    </div>
+                </div>
+                <!-- Entrée 2 -->
+                <div class="menu-card" data-category="entrees">
+                    <div class="menu-card-img item-e2"></div>
+                    <div class="menu-card-info">
+                        <div class="menu-card-header">
+                            <h3>Le Tartare de Saint-Jacques</h3>
+                            <span class="price">24 €</span>
+                        </div>
+                        <p class="menu-card-desc">Agrumes acidulés, émulsion d'eau de mer et perles de yuzu.</p>
+                    </div>
+                </div>
+                <!-- Plat 1 -->
+                <div class="menu-card" data-category="plats">
+                    <div class="menu-card-img item-p1"></div>
+                    <div class="menu-card-info">
+                        <div class="menu-card-header">
+                            <h3>Le Filet de Bœuf Rossini</h3>
+                            <span class="price">42 €</span>
+                        </div>
+                        <p class="menu-card-desc">Foie gras poêlé, jus corsé au Madère, écrasé de pommes de terre ratte.</p>
+                    </div>
+                </div>
+                <!-- Plat 2 -->
+                <div class="menu-card" data-category="plats">
+                    <div class="menu-card-img item-p2"></div>
+                    <div class="menu-card-info">
+                        <div class="menu-card-header">
+                            <h3>Le Bar de Ligne Isolé</h3>
+                            <span class="price">38 €</span>
+                        </div>
+                        <p class="menu-card-desc">Cuit sur peau, mousseline de panais, émulsion vanille-bourbon.</p>
+                    </div>
+                </div>
+                <!-- Desserts 1 -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-card-img item-d1"></div>
+                    <div class="menu-card-info">
+                        <div class="menu-card-header">
+                            <h3>Le Soufflé au Chocolat</h3>
+                            <span class="price">14 €</span>
+                        </div>
+                        <p class="menu-card-desc">Noir Grand Cru 72%, cœur coulant et glace à la fleur de sel de Guérande.</p>
+                    </div>
+                </div>
+                <!-- Desserts 2 -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-card-img item-d2"></div>
+                    <div class="menu-card-info">
+                        <div class="menu-card-header">
+                            <h3>La Sphère Hivernale</h3>
+                            <span class="price">16 €</span>
+                        </div>
+                        <p class="menu-card-desc">Meringue cristallisée, déclinaison de marrons et brumes de chartreuse.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réservation -->
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <div class="reservation-box">
+                <div class="reservation-form-side">
+                    <span class="section-tag">Planifier un moment</span>
+                    <h2 class="section-title">Réserver une Table</h2>
+                    <form id="resto-form">
+                        <div class="form-group">
+                            <label for="name"><i class="fa-solid fa-user"></i> Nom Complet</label>
+                            <input type="text" id="name" required placeholder="Jean Dupont">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests"><i class="fa-solid fa-users"></i> Convives</label>
+                                <select id="guests">
+                                    <option value="1">1 Personne</option>
+                                    <option value="2" selected>2 Personnes</option>
+                                    <option value="3">3 Personnes</option>
+                                    <option value="4">4 Personnes</option>
+                                    <option value="5+">5 Personnes et +</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date"><i class="fa-solid fa-calendar-days"></i> Date</label>
+                                <input type="date" id="date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="time"><i class="fa-solid fa-clock"></i> Heure</label>
+                            <select id="time">
+                                <option value="12:00">12:00 (Déjeuner)</option>
+                                <option value="13:00">13:00 (Déjeuner)</option>
+                                <option value="19:30">19:30 (Dîner)</option>
+                                <option value="20:30">20:30 (Dîner)</option>
+                                <option value="21:30">21:30 (Dîner)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirmer la demande</button>
+                    </form>
+                    <div id="form-success" class="hidden-message">
+                        <i class="fa-solid fa-circle-check"></i> Votre demande de réservation a bien été envoyée !
+                    </div>
+                </div>
+                <div class="reservation-info-side">
+                    <h3>Informations Pratiques</h3>
+                    <div class="info-blocks">
+                        <div class="info-block">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <p>12 Rue de la Gastronomie,<br>75001 Paris</p>
+                        </div>
+                        <div class="info-block">
+                            <i class="fa-solid fa-phone"></i>
+                            <p>+33 (0)1 23 45 67 89</p>
+                        </div>
+                        <div class="info-block">
+                            <i class="fa-solid fa-clock"></i>
+                            <p><strong>Mercredi - Dimanche</strong><br>12h00 - 14h30<br>19h30 - 22h30</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="main-footer">
+        <p>&copy; 2026 L'Étoile Flambée. Tous droits réservés. Conçu avec passion.</p>
+    </footer>
+
+    <!-- Votre fichier JavaScript -->
+    <script src="resto.js"></script>
+</body>
+</html>
